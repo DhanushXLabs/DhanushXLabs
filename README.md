@@ -1,12 +1,12 @@
 <div align="center">
 
-# Dhanush
+# Dhanush S
 
 **Final-Year BCA Student · Aspiring Software Developer**
 
-Python · Java · SQL · React · FastAPI · MongoDB
+Python · Java · SQL · React.js · FastAPI · MongoDB
 
-[GitHub](https://github.com/DhanushXLabs) · [Live Project](https://nexus-six-swart.vercel.app) · [Email](mailto:dhanushmark3000@gmail.com)
+[GitHub](https://github.com/DhanushXLabs) · [LinkedIn](https://www.linkedin.com/in/dhanush-dev/) · [Live Project](https://nexus-six-swart.vercel.app) · [Email](mailto:dhanushmark3000@gmail.com)
 
 </div>
 
@@ -14,11 +14,11 @@ Python · Java · SQL · React · FastAPI · MongoDB
 
 ## About
 
-I am a final-year **Bachelor of Computer Applications (BCA)** student with a strong interest in software engineering, full-stack development, and applied AI. I focus on understanding fundamentals, writing maintainable code, and building applications that solve practical problems.
+I am a final-year **Bachelor of Computer Applications (BCA)** student interested in software development, web technologies, and practical applications of AI. I enjoy understanding how applications work beyond the interface — from frontend behavior and backend logic to APIs and data handling.
 
-I recently designed, built, and deployed **NEXUS**, an AI-powered content and code analysis platform, as my first complete full-stack project. It strengthened my experience across frontend development, REST API design, authentication, databases, testing, and cloud deployment.
+My technical foundation includes Python, Java, C, C++, HTML, CSS, and SQL. I also have basic knowledge of JavaScript and hands-on project experience with React.js, FastAPI, and MongoDB. I use Git, GitHub, and VS Code in my development workflow.
 
-I am looking for **entry-level software development and internship opportunities** where I can contribute responsibly, learn from experienced engineers, and grow into a dependable software developer.
+I am currently focusing on improving my programming fundamentals, learning modern development practices, and building applications that solve practical problems. I am open to **entry-level software development and internship opportunities** where I can contribute to real projects and learn from experienced engineers.
 
 ---
 
@@ -26,9 +26,9 @@ I am looking for **entry-level software development and internship opportunities
 
 | Area | Technologies |
 | --- | --- |
-| **Languages** | Python, Java, C, C++, JavaScript, SQL |
-| **Frontend** | React, Vite, HTML5, CSS3, Tailwind CSS |
-| **Backend** | FastAPI, REST APIs, JWT Authentication, Pydantic |
+| **Languages** | Python, Java, C, C++, JavaScript (Basic), SQL |
+| **Frontend** | HTML, CSS, React.js, Tailwind CSS, Vite |
+| **Backend** | FastAPI, REST APIs, JWT Authentication |
 | **Database** | MongoDB, SQL fundamentals |
 | **Tools & Deployment** | Git, GitHub, VS Code, Postman, pytest, Vercel, Render |
 
@@ -40,7 +40,9 @@ I am looking for **entry-level software development and internship opportunities
 
 ### NEXUS — AI Content & Code Analyzer
 
-A full-stack web application that analyzes AI-style text and source code, detects potential bugs, rewrites content, and verifies understanding through generated assessments.
+**Final-year BCA academic project**
+
+A full-stack web application that analyzes text and source code, identifies potential issues, rewrites content, and supports knowledge-verification workflows.
 
 **My contribution**
 
@@ -51,7 +53,7 @@ A full-stack web application that analyzes AI-style text and source code, detect
 - Built analysis history, shareable reports, audit logging, and email OTP password reset
 - Deployed the frontend on Vercel and the backend on Render
 
-**Stack:** React · Vite · Tailwind CSS · Python · FastAPI · MongoDB · JWT · Vercel · Render
+**Stack:** React.js · Vite · Tailwind CSS · Python · FastAPI · MongoDB · JWT · Vercel · Render
 
 [Live Application](https://nexus-six-swart.vercel.app) · [Source Code](https://github.com/DhanushXLabs/NEXUS)
 
@@ -60,7 +62,8 @@ A full-stack web application that analyzes AI-style text and source code, detect
 ## Education
 
 **Bachelor of Computer Applications (BCA)**  
-Final-year student
+Seshadripuram Main College · Bengaluru  
+2024 – 2027 (Expected)
 
 *Relevant areas:* Programming Fundamentals, Data Structures, Database Management Systems, Software Engineering, Web Development
 
@@ -68,11 +71,12 @@ Final-year student
 
 ## Currently Learning
 
+- JavaScript fundamentals
+- Backend development and REST API integration
 - Data Structures and Algorithms
-- SQL and Database Management
-- Backend Architecture and API Design
-- Software Engineering Practices
-- Applied AI Integration
+- SQL and database management
+- Building practical full-stack applications
+- Applied AI integration
 
 ---
 
@@ -100,6 +104,7 @@ Final-year student
 
 ## Connect
 
+- **LinkedIn:** [linkedin.com/in/dhanush-dev](https://www.linkedin.com/in/dhanush-dev/)
 - **GitHub:** [github.com/DhanushXLabs](https://github.com/DhanushXLabs)
 - **Email:** [dhanushmark3000@gmail.com](mailto:dhanushmark3000@gmail.com)
 - **Featured Project:** [NEXUS Live Demo](https://nexus-six-swart.vercel.app)
@@ -108,6 +113,6 @@ Final-year student
 
 <div align="center">
 
-*Learning with purpose. Building with discipline.*
+*Building, testing, learning and improving — one project at a time.*
 
 </div>
