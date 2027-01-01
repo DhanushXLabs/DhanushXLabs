@@ -1,68 +1,38 @@
 <div align="center">
 
-# Hi, I'm Dhanush
+# Dhanush
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=6366F1&center=true&vCenter=true&width=650&lines=Aspiring+Software+Developer;Final-Year+BCA+Student;Python+%7C+Java+%7C+React;Exploring+AI+%26+Full-Stack+Development" alt="Typing SVG" />
+**Final-Year BCA Student · Aspiring Software Developer**
 
-**Aspiring Software Developer | Final-Year BCA Student**
+Python · Java · SQL · React · FastAPI · MongoDB
 
-I'm a final-year BCA student passionate about software development, problem-solving, and building practical technology solutions. I enjoy exploring different technologies, developing full-stack applications, and integrating AI into real-world projects.
-
-<a href="https://nexus-six-swart.vercel.app">
-  <img src="https://img.shields.io/badge/Live%20Demo-NEXUS-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="NEXUS Live Demo" />
-</a>
-<a href="https://github.com/DhanushXLabs/NEXUS">
-  <img src="https://img.shields.io/badge/Featured%20Project-NEXUS-4F46E5?style=for-the-badge&logo=github&logoColor=white" alt="NEXUS Repository" />
-</a>
-<a href="mailto:dhanushmark3000@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
+[GitHub](https://github.com/DhanushXLabs) · [Live Project](https://nexus-six-swart.vercel.app) · [Email](mailto:dhanushmark3000@gmail.com)
 
 </div>
 
 ---
 
-## About Me
+## About
 
-- 🎓 Final-year **BCA** student
-- 💻 Interested in **Software Development** and **Full-Stack Development**
-- 🤖 Exploring **Artificial Intelligence** and AI-powered applications
-- 🔭 Currently building and improving practical projects
-- 🌱 Continuously learning new technologies and development practices
-- 🎯 Looking for entry-level opportunities to learn, contribute, and grow
+I am a final-year **Bachelor of Computer Applications (BCA)** student with a strong interest in software engineering, full-stack development, and applied AI. I focus on understanding fundamentals, writing maintainable code, and building applications that solve practical problems.
+
+I recently designed, built, and deployed **NEXUS**, an AI-powered content and code analysis platform, as my first complete full-stack project. It strengthened my experience across frontend development, REST API design, authentication, databases, testing, and cloud deployment.
+
+I am looking for **entry-level software development and internship opportunities** where I can contribute responsibly, learn from experienced engineers, and grow into a dependable software developer.
 
 ---
 
-## Technical Skills
+## Core Skills
 
-**Programming Languages**
+| Area | Technologies |
+| --- | --- |
+| **Languages** | Python, Java, C, C++, JavaScript, SQL |
+| **Frontend** | React, Vite, HTML5, CSS3, Tailwind CSS |
+| **Backend** | FastAPI, REST APIs, JWT Authentication, Pydantic |
+| **Database** | MongoDB, SQL fundamentals |
+| **Tools & Deployment** | Git, GitHub, VS Code, Postman, pytest, Vercel, Render |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-
-**Web Technologies**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-
-**Backend & Database**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=mysql&logoColor=white)
-
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+*Skills reflect academic coursework and hands-on project work. I only list technologies I can explain and demonstrate.*
 
 ---
 
@@ -70,27 +40,29 @@ I'm a final-year BCA student passionate about software development, problem-solv
 
 ### NEXUS — AI Content & Code Analyzer
 
-**NEXUS** is an AI-powered full-stack application designed to analyze content and source code, assist with content transformation, identify potential code issues, and evaluate user knowledge.
+A full-stack web application that analyzes AI-style text and source code, detects potential bugs, rewrites content, and verifies understanding through generated assessments.
 
-<a href="https://nexus-six-swart.vercel.app">
-  <img src="https://img.shields.io/badge/Live%20Application-nexus--six--swart.vercel.app-6366F1?style=flat-square&logo=vercel&logoColor=white" alt="Live Application" />
-</a>
-<a href="https://github.com/DhanushXLabs/NEXUS">
-  <img src="https://img.shields.io/badge/Source%20Code-DhanushXLabs%2FNEXUS-181717?style=flat-square&logo=github&logoColor=white" alt="Source Code" />
-</a>
+**My contribution**
 
-**Key features**
+- Built a responsive React + Vite frontend with Tailwind CSS
+- Developed FastAPI REST APIs with JWT authentication and MongoDB persistence
+- Implemented text and code analysis, bug detection, rewriting, and verification workflows
+- Added PDF, DOCX, TXT, Markdown, and source-code upload support
+- Built analysis history, shareable reports, audit logging, and email OTP password reset
+- Deployed the frontend on Vercel and the backend on Render
 
-- **Text Analysis** — readability, vocabulary complexity, repetition, quality signals, and AI-likelihood estimation
-- **Code Analysis** — syntax checks, maintainability signals, code smells, and AI-style detection across 8 languages
-- **Knowledge Rewriter** — transforms text and source code with before/after comparison
-- **Bug Finder** — identifies common issues and suggests fixes
-- **Knowledge Verification** — generates questions and coding challenges, grades answers, and produces an understanding score
-- **History & Reports** — stores analyses, supports TXT/MD/PDF/DOCX/code uploads, and generates shareable reports
-- **Secure Authentication** — JWT login, profile management, password change, and email OTP password reset
-- **Responsive UI** — tested across desktop, tablet, and mobile layouts
+**Stack:** React · Vite · Tailwind CSS · Python · FastAPI · MongoDB · JWT · Vercel · Render
 
-**Technologies:** React, Vite, Tailwind CSS, Python, FastAPI, MongoDB, AI APIs
+[Live Application](https://nexus-six-swart.vercel.app) · [Source Code](https://github.com/DhanushXLabs/NEXUS)
+
+---
+
+## Education
+
+**Bachelor of Computer Applications (BCA)**  
+Final-year student
+
+*Relevant areas:* Programming Fundamentals, Data Structures, Database Management Systems, Software Engineering, Web Development
 
 ---
 
@@ -98,13 +70,23 @@ I'm a final-year BCA student passionate about software development, problem-solv
 
 - Data Structures and Algorithms
 - SQL and Database Management
-- Full-Stack Development
-- Software Engineering
-- AI Integration
+- Backend Architecture and API Design
+- Software Engineering Practices
+- Applied AI Integration
 
 ---
 
-## GitHub Stats
+## Professional Approach
+
+- Write clear, maintainable code and document work honestly
+- Validate critical flows with tests before deployment
+- Treat security as a requirement: no committed secrets, proper authentication, scoped access
+- Learn fundamentals deeply rather than chasing frameworks
+- Communicate clearly, accept feedback, and take ownership of work
+
+---
+
+## GitHub Activity
 
 <div align="center">
 
@@ -116,25 +98,16 @@ I'm a final-year BCA student passionate about software development, problem-solv
 
 ---
 
-## More Projects Coming Soon
+## Connect
 
-I'm currently building and improving practical projects to strengthen my skills in software development, databases, and AI integration. New repositories will be added here as they are completed.
+- **GitHub:** [github.com/DhanushXLabs](https://github.com/DhanushXLabs)
+- **Email:** [dhanushmark3000@gmail.com](mailto:dhanushmark3000@gmail.com)
+- **Featured Project:** [NEXUS Live Demo](https://nexus-six-swart.vercel.app)
 
 ---
 
-## Connect With Me
-
-<p align="left">
-  <a href="https://github.com/DhanushXLabs">
-    <img src="https://img.shields.io/badge/GitHub-DhanushXLabs-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="mailto:dhanushmark3000@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-dhanushmark3000%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-</p>
-
 <div align="center">
 
-### Learning, building and improving one project at a time.
+*Learning with purpose. Building with discipline.*
 
 </div>
